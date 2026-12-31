@@ -1,0 +1,45 @@
+# 6TWELVE — Phase 4.1 Forensic Review of `assets/source/home.glb`
+
+> **Honesty Note:** Screenshots have **NOT** been generated yet inside this sandbox because `powershell` is unavailable in `%PATH%`. Run `python tools/preview_home_glb.py --capture` locally on Windows 11 to produce the 7 genuine screenshots inside `assets/inspection/home_glb/`.
+
+---
+
+## 1. Confirmed Facts (From User's Real GLB + Panda3D Inspection)
+- **File:** `assets/source/home.glb` (`671,060 bytes` / `0.64 MB`), GLB 2.0, Generator: Blender glTF I/O v5.3.43.
+- **Structure:** **1 node, 1 single merged mesh** (no separate door, window, stair, cupboard, room, or furniture nodes).
+- **Geometry Budget:** **24,070 vertices / 15,410 triangles** (very lightweight for Ryzen 7 7730U / Radeon iGPU).
+- **Materials & Textures:** **0 materials, 0 textures, 0 animations** (untextured clay geometry; triggers Panda3D empty RenderState warning).
+- **Panda3D TightBounds (Raw):** **`442.153 × 405.741 × 196.030 metres`**.
+- **Node Transform:** `scale = (2.60, 2.60, 2.60)`, `translation = (136.08, 0.00, -124.87)`.
+
+## 2. Scale & Transform Analysis
+- The raw model is **~30×–40× too large** for a real 3-story house (`~9.5 m` tall).
+- Scaling `196.030 m → 9.5 m` requires a factor of **`~0.04846`**, yielding an approximate footprint of **`21.4 m × 19.7 m × 9.5 m`** (still noticeably larger/wider than our `15.2 m × 12.6 m` `HOUSE_BLUEPRINT.md` footprint — confirm visually in preview!).
+- Origin is heavily offset `(136.08, 0.00, -124.87)` and must be re-centered in Blender if ever reused.
+
+## 3. Feasibility vs. 6TWELVE Requirements
+| Requirement | Status in `home.glb` |
+|---|---|
+| Ground floor (foyer, living, kitchen, garage, stairs) | **Unverified visually — likely missing/merged** (1 mesh, 15.4k tris total) |
+| First floor (hallway, bathroom, bedroom, 1-monitor workstation) | **Unverified visually — likely missing/merged** |
+| Second floor (attic + adjacent Cupboards A & B) | **Unverified visually — likely missing/merged** |
+| Separate interactive doors / garage shutter / slatted cupboards | **MISSING** (only 1 single merged node) |
+| Separate 8 room switchboards | **MISSING** |
+| Materials & PBR textures | **MISSING** (`0 materials, 0 textures`) |
+| Triangle budget for Radeon iGPU | **PASS** (`15,410 tris` is very light) |
+
+## 4. Genuine Screenshot Locations
+Pending local run of:
+```powershell
+python tools/preview_home_glb.py --capture
+```
+Will write to `assets/inspection/home_glb/`:
+- `exterior_front.png`, `exterior_back.png`, `exterior_left.png`, `exterior_right.png`, `top_down.png`, `closeup_front.png`, `interior_center.png`.
+
+## 5. Preliminary Engineering Verdict (Subject to Local Screenshot Inspection)
+Based purely on confirmed structural metadata (`1 node`, `1 mesh`, `0 materials`, `0 textures`, `15,410 tris` total, `442 × 406 × 196 m` raw bounds, offset origin):
+
+- **NOT suitable as a drop-in primary house environment.**
+- Likely best used (at most) as an **exterior reference / background silhouette** after re-centering, scaling, and texturing in Blender — **NOT** as the walkable 3-story interior of 6TWELVE (which requires exact blueprint rooms, 3 entrance steps, garage shutter, switchback stairs + landings, 8 switchboards, and adjacent slatted attic cupboards).
+
+## Verdict: **UNSUITABLE** (as primary walkable house; re-confirm after viewing local screenshots)

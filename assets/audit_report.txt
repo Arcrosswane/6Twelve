@@ -1,0 +1,65 @@
+6TWELVE Phase 3.1 Diagnostic Asset Audit (27 models found)
+==============================================================================
+CWD:             C:\Users\virat\OneDrive\Desktop\Projects\Game
+Python:          C:\Users\virat\OneDrive\Desktop\Projects\Game\.venv\Scripts\python.exe
+Panda3D:         1.10.16
+panda3d-gltf:    INSTALLED (C:\Users\virat\OneDrive\Desktop\Projects\Game\.venv\Lib\site-packages\gltf\__init__.py)
+Registry .gltf:  Python loader
+Registry .glb:   Python loader
+==============================================================================
+[OK]   assets/models/environment/cozy_house_details.glb
+       Size (W×D×H): 12.830 × 11.210 × 5.382 m | MinZ: 0.540 | MaxZ: 5.922
+[OK]   assets/models/environment/fern_02/fern_02_1k.gltf
+       Size (W×D×H): 1.973 × 1.724 × 0.428 m | MinZ: -0.031 | MaxZ: 0.397
+[OK]   assets/models/environment/shrub_04/shrub_04_1k.gltf
+       Size (W×D×H): 0.584 × 0.146 × 0.219 m | MinZ: -0.006 | MaxZ: 0.213
+[OK]   assets/models/environment/street_lamp_01/street_lamp_01_1k.gltf
+       Size (W×D×H): 0.704 × 0.386 × 3.871 m | MinZ: 0.000 | MaxZ: 3.871
+[OK]   assets/models/furniture/ClassicNightstand_01/ClassicNightstand_01_1k.gltf
+       Size (W×D×H): 0.568 × 0.424 × 0.700 m | MinZ: -0.000 | MaxZ: 0.700
+[OK]   assets/models/furniture/GothicBed_01/GothicBed_01_1k.gltf
+       Size (W×D×H): 1.494 × 2.040 × 1.534 m | MinZ: -0.000 | MaxZ: 1.534
+[OK]   assets/models/furniture/desk_lamp_arm_01/desk_lamp_arm_01_1k.gltf
+       Size (W×D×H): 0.202 × 0.614 × 0.893 m | MinZ: -0.088 | MaxZ: 0.805
+[OK]   assets/models/furniture/industrial_coffee_table/industrial_coffee_table_1k.gltf
+       Size (W×D×H): 0.778 × 0.758 × 0.638 m | MinZ: -0.000 | MaxZ: 0.638
+[OK]   assets/models/furniture/metal_office_desk/metal_office_desk_1k.gltf
+       Size (W×D×H): 2.000 × 0.947 × 0.788 m | MinZ: 0.000 | MaxZ: 0.788
+[OK]   assets/models/furniture/modern_arm_chair_01/modern_arm_chair_01_1k.gltf
+       Size (W×D×H): 0.820 × 0.987 × 1.023 m | MinZ: 0.000 | MaxZ: 1.023
+[OK]   assets/models/furniture/painted_wooden_cabinet/painted_wooden_cabinet_1k.gltf
+       Size (W×D×H): 1.195 × 0.617 × 1.182 m | MinZ: -0.000 | MaxZ: 1.181
+[OK]   assets/models/furniture/painted_wooden_nightstand/painted_wooden_nightstand_1k.gltf
+       Size (W×D×H): 0.505 × 0.509 × 0.616 m | MinZ: -0.000 | MaxZ: 0.616
+[OK]   assets/models/furniture/round_wooden_table_01/round_wooden_table_01_1k.gltf
+       Size (W×D×H): 1.399 × 1.399 × 1.005 m | MinZ: -0.001 | MaxZ: 1.004
+[OK]   assets/models/furniture/sofa_02/sofa_02_1k.gltf
+       Size (W×D×H): 1.807 × 0.818 × 0.709 m | MinZ: 0.000 | MaxZ: 0.710
+[OK]   assets/models/furniture/steel_frame_shelves_03/steel_frame_shelves_03_1k.gltf
+       Size (W×D×H): 2.351 × 0.721 × 2.312 m | MinZ: -0.000 | MaxZ: 2.312
+[OK]   assets/models/kitchen/carved_wooden_plate/carved_wooden_plate_1k.gltf
+       Size (W×D×H): 0.272 × 0.269 × 0.038 m | MinZ: -0.002 | MaxZ: 0.036
+[OK]   assets/models/kitchen/multi_cleaner_5_litre/multi_cleaner_5_litre_1k.gltf
+       Size (W×D×H): 0.219 × 0.106 × 0.300 m | MinZ: -0.000 | MaxZ: 0.300
+[OK]   assets/models/kitchen/plastic_bottle_gallon/plastic_bottle_gallon_1k.gltf
+       Size (W×D×H): 0.166 × 0.126 × 0.274 m | MinZ: -0.000 | MaxZ: 0.274
+[OK]   assets/models/kitchen/wooden_bowl_01/wooden_bowl_01_1k.gltf
+       Size (W×D×H): 0.313 × 0.309 × 0.094 m | MinZ: 0.001 | MaxZ: 0.094
+[OK]   assets/models/kitchen/wooden_bowl_02/wooden_bowl_02_1k.gltf
+       Size (W×D×H): 0.131 × 0.125 × 0.073 m | MinZ: 0.000 | MaxZ: 0.073
+[OK]   assets/models/props/cardboard_box_01/cardboard_box_01_1k.gltf
+       Size (W×D×H): 0.387 × 0.516 × 0.342 m | MinZ: -0.007 | MaxZ: 0.335
+[OK]   assets/models/props/held_flashlight.glb
+       Size (W×D×H): 0.180 × 0.572 × 0.311 m | MinZ: -0.229 | MaxZ: 0.082
+[OK]   assets/models/props/metal_trash_can/metal_trash_can_1k.gltf
+       Size (W×D×H): 1.778 × 0.556 × 0.906 m | MinZ: 0.000 | MaxZ: 0.906
+[OK]   assets/models/props/plastic_crate_02/plastic_crate_02_1k.gltf
+       Size (W×D×H): 0.506 × 0.406 × 0.254 m | MinZ: -0.000 | MaxZ: 0.254
+[OK]   assets/models/props/survival_psx.glb
+       Size (W×D×H): 2.743 × 4.668 × 1.017 m | MinZ: -0.072 | MaxZ: 0.945
+[OK]   assets/models/props/torch.glb
+       Size (W×D×H): 1.423 × 4.000 × 1.423 m | MinZ: -0.002 | MaxZ: 1.422
+[OK]   assets/models/props/wall_clock/wall_clock_1k.gltf
+       Size (W×D×H): 0.320 × 0.047 × 0.320 m | MinZ: -0.160 | MaxZ: 0.160
+==============================================================================
+SUMMARY: 27 discovered | 27 OK | 0 FAILED

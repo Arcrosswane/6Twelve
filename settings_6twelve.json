@@ -1,0 +1,13 @@
+{
+  "master": 0.9,
+  "sfx": 0.9,
+  "ambience": 0.8,
+  "sens": 0.14,
+  "res_index": 0,
+  "fullscreen": false,
+  "quality": 1,
+  "resolution": [
+    1600,
+    900
+  ]
+}

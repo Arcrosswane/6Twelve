@@ -1,0 +1,1476 @@
+# 6TWELVE
+
+## Current story order - December 2026
+
+1. Forest Road
+2. Arriving Home
+3. The Door Slam
+4. Something Isn't Right
+5. Leaving
+6. The House Is Not Safe
+
+The Door Slam takes place in the same house between arrival and the second
+alert. Sam watches television, hears an unexplained upstairs door sound,
+checks the hallway, bedroom and bathroom, and returns to the couch. The
+television continues during the investigation. No person appears and no
+door moves. The following workstation sequence and alert chronology remain
+in place. Older notes below describe earlier development states.
+
+## Complete Game Design Document (GDD)
+
+**Project codename:** 6TWELVE  
+**Game genre:** First-Person Horror, Psychological Thriller, Mystery, Exploration  
+**Initial release:** Episode 1 — The Hallway Sensor  
+**Game engine:** Panda3D  
+**Programming language:** Python  
+**Target platform:** Windows PC  
+**Rendering style:** Realistic 3D, atmospheric horror  
+**Visual reference:** Fears to Fathom  
+**Camera:** First-person  
+**Development environment:** Google Antigravity with Gemini AI  
+**Project status:** In development; six-scene sequence active. See the current story order above and DEVELOPMENT_STATUS.md for verification notes.
+
+---
+
+# 1. PROJECT OVERVIEW
+
+## 1.1 What is 6TWELVE?
+
+6TWELVE is a first-person psychological horror and mystery game focused on realistic environments, immersive exploration, storytelling and suspense.
+
+The game takes inspiration from the atmosphere and storytelling approach of Fears to Fathom, but it must have its own original identity, characters, locations, stories and gameplay.
+
+The central idea is simple:
+
+**Make ordinary places feel unsafe.**
+
+Players should experience situations that initially seem completely normal but gradually become disturbing.
+
+Instead of relying on constant monsters, supernatural creatures or jump scares, the game should create fear through:
+- Strange environmental details.
+- Unexplained events.
+- Unusual sounds.
+- Suspicious characters.
+- Unexpected changes in familiar locations.
+- Story clues.
+- Realistic situations.
+- Tension and uncertainty.
+
+The player should constantly feel curious about what is happening.
+
+## 1.2 Overall vision
+
+The game should feel like the player is living inside a realistic horror movie.
+
+The player should be able to:
+- Walk around realistic environments.
+- Interact with everyday objects.
+- Explore buildings and surrounding locations.
+- Receive phone messages and notifications.
+- Investigate suspicious events.
+- Discover hidden information.
+- Complete ordinary tasks.
+- Make decisions.
+- Experience tense sequences.
+- Uncover the truth behind each episode.
+
+The game should prioritise atmosphere and immersion over unnecessary action.
+
+---
+
+# 2. GAME STRUCTURE
+
+6TWELVE will follow a two-stage development and release strategy.
+
+## Stage 1: Connected explorable world
+
+Initially, the game will be developed around a connected environment with explorable locations.
+
+The first episode will focus on one large, detailed three-story house and its surrounding environment.
+
+The architecture should support future expansion.
+
+The world should not be designed as a collection of disconnected rooms or isolated menus.
+
+Players should move naturally between connected spaces.
+
+## Stage 2: Episodic horror experience
+
+After the initial world and core gameplay systems are established, the game will expand into separate episodes.
+
+Each episode will introduce:
+- A new location.
+- A new story.
+- New characters.
+- Different mysteries.
+- New interactive objects.
+- New gameplay situations.
+- Different endings where appropriate.
+
+Possible future episodes:
+
+| Episode | Location | Theme |
+|---|---|---|
+| Episode 1 | Three-story suburban house | Hidden intruder |
+| Episode 2 | Abandoned hospital | Unexplained incidents |
+| Episode 3 | Underground facility | Secret research |
+| Episode 4 | Remote settlement | Disappearing residents |
+| Episode 5 | Isolated roadside motel | Mysterious guests |
+
+These are possible future concepts, not confirmed stories.
+
+The architecture must allow new episodes without rewriting the entire game.
+
+---
+
+# 3. EPISODE 1 — THE HALLWAY SENSOR
+
+## 3.1 Episode overview
+
+**Title:** The Hallway Sensor
+
+**Setting:** A quiet, slightly cluttered, three-story suburban house.
+
+**Time:** Primarily evening and night.
+
+**Weather:** Rain and heavy wind.
+
+**Main character:** Sam.
+
+**Supporting character:** Maya.
+
+**Antagonist:** An ordinary-looking man secretly living inside the house.
+
+**Main mystery:** Someone has been entering and living inside Sam's house without his knowledge.
+
+The episode begins with a routine evening and gradually develops into a frightening discovery.
+
+## 3.2 Story premise
+
+Sam lives in a three-story house with his wife, Maya.
+
+Their home has a security system with motion sensors and an indoor camera.
+
+For some time, the first-floor hallway sensor has been generating occasional false alarms.
+
+Sam assumes the security system is malfunctioning.
+
+Maya is also aware of the issue.
+
+However, the alerts are not false.
+
+An unknown man has secretly been entering the house using a spare key and hiding in the third-floor storage area.
+
+He has been staying there when the house is empty, using food, clothes and other household belongings.
+
+Sam has no idea that someone else has been inside his home.
+
+The player gradually discovers the evidence.
+
+---
+
+# 4. CHARACTERS
+
+## 4.1 Sam — Main protagonist
+
+Sam is the playable character.
+
+**Personality:**
+- Ordinary working adult.
+- Lives with Maya.
+- Generally practical.
+- Does not immediately assume paranormal activity.
+- Initially believes the security system is malfunctioning.
+
+**Gameplay representation:**
+- First-person camera.
+- Visible first-person hands where appropriate.
+- Walking and running animations.
+- Object interaction.
+- Smartphone interaction.
+- Flashlight interaction.
+
+The player experiences the entire story from Sam's perspective.
+
+Do not use third-person gameplay unless specifically required for a cinematic sequence.
+
+## 4.2 Maya — Supporting character
+
+Maya is Sam's wife.
+
+She is away from home during the first part of the story.
+
+She communicates with Sam through text messages and later appears as a passenger in the car.
+
+**Personality:**
+- Familiar and conversational.
+- Concerned about the security alerts.
+- Initially believes the system is malfunctioning.
+- Becomes frightened when the situation escalates.
+
+**Implementation:**
+- Smartphone text messages.
+- Dialogue.
+- Passenger character model.
+- Basic animations.
+- Facial expressions if available.
+
+## 4.3 The intruder — Antagonist
+
+The intruder is an ordinary-looking man.
+
+He is not a supernatural creature.
+
+**Appearance:**
+- Male.
+- Slightly gaunt appearance.
+- Ordinary hoodie.
+- Casual trousers.
+- Realistic human proportions.
+
+**Behaviour:**
+- Secretly enters the house.
+- Uses the pantry for food.
+- Hides in the third-floor storage area.
+- Avoids being noticed.
+- Reacts when his hiding place is discovered.
+
+The intruder should appear believable rather than exaggerated.
+
+His presence should create psychological tension.
+
+---
+
+# 5. COMPLETE STORY AND GAMEPLAY
+
+The episode is divided into five acts.
+
+## ACT 1 — THE GLITCH
+
+### Purpose
+
+Introduce the house, characters, controls and ordinary daily routine.
+
+The player must become familiar with the environment before anything frightening happens.
+
+### Opening sequence
+
+The game begins with Sam driving home after purchasing groceries.
+
+The player sees the road and surroundings through the car windshield.
+
+Sam's phone buzzes.
+
+An automated SMS from SafeHome Security appears:
+
+"ALERT: Motion Detected - 1st Floor Hallway."
+
+Sam texts Maya:
+
+"Sensor tripped again."
+
+Maya replies:
+
+"Ugh, call tech support tomorrow. I locked everything before leaving."
+
+### At home
+
+Sam arrives home.
+
+The player must:
+
+1. Park the car.
+2. Exit the vehicle.
+3. Collect the groceries.
+4. Approach the front door.
+5. Unlock the deadbolt.
+6. Enter the house.
+7. Put the groceries away.
+8. Turn on the kitchen lights.
+
+The house should feel ordinary and familiar.
+
+### Subtle clues
+
+Some environmental details should suggest that something is wrong.
+
+Examples:
+
+- The second-floor bathroom door is closed, although it is usually slightly open.
+- An umbrella in the hallway stand is wet despite the weather and circumstances.
+- A few household objects are slightly out of place.
+- The player may notice an unusual sound from upstairs.
+
+These clues must not be explained immediately.
+
+### Ending
+
+Sam sits at his computer desk and puts on his headphones.
+
+The environment becomes quiet.
+
+---
+
+## ACT 2 — THE ESCALATION
+
+### Purpose
+
+Create tension through repeated suspicious events.
+
+### Event 1 — 10:15 PM
+
+A notification appears:
+
+"ALERT: Motion Detected - 1st Floor Hallway."
+
+The player removes the headphones.
+
+Objective:
+
+**Check the first-floor hallway.**
+
+Sam walks downstairs.
+
+The hallway is empty.
+
+The front and back doors appear locked.
+
+The player can inspect the security panel.
+
+Sam assumes that the sensor is malfunctioning.
+
+He resets the alarm and returns upstairs.
+
+### Event 2 — 10:42 PM
+
+A text message arrives from Maya:
+
+"Did you leave the pantry light on when you checked downstairs?"
+
+The player returns to the kitchen to get water.
+
+The pantry door is slightly open.
+
+Inside, a half-empty water bottle is sitting on the floor near the bottom shelf.
+
+This is an important clue.
+
+The player should be able to inspect it.
+
+Do not immediately reveal who left it there.
+
+### Atmosphere
+
+- Rain continues outside.
+- The house is quiet.
+- Some distant environmental sounds are audible.
+- Lighting remains realistic.
+- No unnecessary jump scares.
+
+---
+
+## ACT 3 — THE OPEN DOOR
+
+### Purpose
+
+Create the major turning point.
+
+The following evening, Sam leaves to pick Maya up from the station.
+
+The player experiences a short driving sequence.
+
+Maya sits in the passenger seat.
+
+On the way home, Sam receives two notifications:
+
+"ALERT: Motion Detected - 1st Floor Hallway."
+
+"ALERT: Motion Detected - Front Entry."
+
+The car approaches the driveway.
+
+The headlights illuminate the front porch.
+
+The front door is hanging wide open.
+
+Maya panics:
+
+"I literally watched you deadbolt that door before we left."
+
+### Objective
+
+**Check the house.**
+
+Sam asks Maya to stay inside the locked car.
+
+The car engine remains running.
+
+Sam exits and approaches the entrance.
+
+The house is dark.
+
+The player enters using a phone flashlight.
+
+---
+
+## ACT 4 — THE CLIMAX
+
+### Purpose
+
+Deliver the main horror experience and reveal the mystery.
+
+### Environment
+
+The house is dark.
+
+The electrical power is still available, but the normal lights do not turn on.
+
+The phone flashlight becomes the player's main light source.
+
+The player moves through the first floor.
+
+The hallway sensor blinks red.
+
+Something has triggered it.
+
+The player must investigate.
+
+### Exploration
+
+The player moves toward the second floor.
+
+Environmental sounds become more noticeable.
+
+Floorboards creak.
+
+Distant movement may be heard.
+
+The third floor remains unexplored.
+
+### The reveal
+
+Sam reaches the attic / guest room.
+
+The closet door is slightly open.
+
+Inside, the player discovers:
+
+- A sleeping bag.
+- Winter coats.
+- Empty snack wrappers.
+- A phone charger.
+- A cable connected to an electrical socket.
+- Empty bottles.
+- Cardboard boxes.
+- Personal belongings.
+
+These items suggest that someone has been living there.
+
+The player finally understands that the earlier incidents were not random.
+
+### The intruder
+
+A floorboard creaks outside the guest room.
+
+A silhouette enters.
+
+It is an ordinary-looking man wearing a hoodie.
+
+He is holding Sam's missing house key.
+
+The intruder notices that the hidden belongings have been exposed.
+
+He slowly turns toward Sam's hiding place.
+
+### Interactive sequence
+
+The player must react.
+
+Possible interactions:
+- Turn off the phone flashlight.
+- Hide behind the door.
+- Hide under the bed.
+- Remain quiet.
+- Wait for an opportunity to escape.
+
+The sequence should use sound, lighting, animation and timing to create tension.
+
+Do not make the player fight the intruder.
+
+The main goal is to escape.
+
+---
+
+## ACT 5 — THE ESCAPE AND ENDING
+
+### Purpose
+
+Finish the episode with a tense escape and a disturbing conclusion.
+
+Sam escapes the room.
+
+He runs down the staircase.
+
+The hallway motion detector blinks red one final time.
+
+The alarm siren activates.
+
+Sam reaches the front door and escapes.
+
+He runs toward the car.
+
+Maya drives away and calls emergency services.
+
+### Epilogue
+
+A black screen appears.
+
+Text:
+
+"Police swept the house 20 minutes later. The man was gone. They found signs he had been living in the third-floor crawlspace for at least three weeks. He never stole a single valuable—only food and clothes. The spare key under the mat was never found."
+
+The screen fades out.
+
+Episode 1 ends.
+
+---
+
+# 6. WORLD AND ENVIRONMENT DESIGN
+
+## 6.1 Main location
+
+The main environment is a realistic three-story suburban house.
+
+The house must feel lived-in.
+
+Avoid making it look like a perfectly clean architectural showroom.
+
+It should include:
+- Furniture.
+- Decorations.
+- Personal belongings.
+- Household clutter.
+- Electrical appliances.
+- Photographs.
+- Curtains.
+- Rugs.
+- Kitchen items.
+- Storage objects.
+
+## 6.2 Ground floor
+
+Required locations:
+
+1. Front entrance.
+2. Main hallway.
+3. Kitchen.
+4. Pantry.
+5. Living room.
+6. Computer workspace.
+7. Back door.
+
+## 6.3 Second floor
+
+Required locations:
+
+1. Main bedroom.
+2. Bathroom.
+3. Hallway.
+4. Staircase landing.
+
+## 6.4 Third floor
+
+Required locations:
+
+1. Guest room.
+2. Attic.
+3. Storage area.
+4. Hidden sleeping area.
+
+## 6.5 Exterior
+
+Required locations:
+
+1. Front driveway.
+2. Front porch.
+3. Street.
+4. Backyard.
+5. Garden.
+6. Car parking area.
+
+All areas should be connected logically.
+
+The player should not experience unexplained teleportation between rooms.
+
+---
+
+# 7. GAMEPLAY SYSTEMS
+
+The game should have the following systems.
+
+## 7.1 First-person controller
+
+Required features:
+
+- WASD movement.
+- Mouse camera control.
+- Jumping only if needed.
+- Walking.
+- Running.
+- Smooth camera movement.
+- Collision detection.
+- Gravity.
+- Staircase navigation.
+- Sensible movement speed.
+- Configurable mouse sensitivity.
+
+The camera must remain at a believable human eye height.
+
+Avoid excessive camera movement or motion sickness.
+
+## 7.2 Interaction system
+
+Players should be able to interact with nearby objects.
+
+Examples:
+- Open and close doors.
+- Pick up objects.
+- Put groceries away.
+- Use light switches.
+- Inspect suspicious items.
+- Open drawers.
+- Interact with computers.
+- Use the phone.
+- Reset the security panel.
+- Activate the flashlight.
+
+Interaction should be contextual.
+
+Show a small prompt when the player looks at an interactive object.
+
+Example:
+
+"Press E to interact."
+
+Use a central crosshair or subtle interaction indicator.
+
+## 7.3 Inventory system
+
+The player should have a simple inventory.
+
+Possible items:
+- House keys.
+- Smartphone.
+- Flashlight.
+- Groceries.
+- Important clues.
+
+The inventory should not occupy too much screen space.
+
+## 7.4 Smartphone system
+
+The smartphone is an important storytelling device.
+
+It should display:
+
+- SMS messages.
+- Security notifications.
+- Time.
+- Contacts.
+- Important story messages.
+
+The phone should have a believable interface.
+
+Messages must appear at specific story moments.
+
+Do not generate random story messages that contradict the scripted narrative.
+
+## 7.5 Computer system
+
+Sam's computer is used in Act 1 and Act 2.
+
+It should display a simple desktop interface.
+
+Required features:
+- Desktop wallpaper.
+- Clock.
+- Notification pop-ups.
+- Security alerts.
+- Optional basic computer interaction.
+
+The computer is mainly a storytelling element.
+
+## 7.6 Security system
+
+The security system contains:
+- Motion sensors.
+- Alarm control panel.
+- Indoor camera.
+- Door sensors.
+- Alarm siren.
+
+Motion sensors must support different states:
+
+1. Normal.
+2. Detection.
+3. Alert.
+4. Reset.
+
+The red blinking light is an important visual clue.
+
+## 7.7 Flashlight system
+
+The flashlight is used during the final act.
+
+Required:
+- Toggle on/off.
+- Directional light.
+- Adjustable brightness.
+- Realistic light falloff.
+- Optional battery system for future episodes.
+
+The flashlight should illuminate nearby objects without making the entire environment bright.
+
+## 7.8 Door system
+
+Doors must support:
+- Opening.
+- Closing.
+- Locked and unlocked states.
+- Interaction.
+- Collision.
+- Appropriate sounds.
+
+Doors should rotate around realistic hinges.
+
+Do not simply make doors disappear or instantly change their position.
+
+---
+
+# 8. VISUAL DIRECTION AND GRAPHICS
+
+## 8.1 Visual reference
+
+The main visual reference is Fears to Fathom.
+
+The game should have:
+- Realistic 3D environments.
+- Detailed household interiors.
+- Believable proportions.
+- Natural-looking materials.
+- Atmospheric shadows.
+- Realistic lighting.
+- Slight visual imperfections.
+- Subtle film grain.
+- Restrained VHS-style effects where appropriate.
+
+Do not reproduce copyrighted assets, maps, characters, interfaces or exact scenes from other games.
+
+Create an original visual identity.
+
+## 8.2 Rendering
+
+Use Panda3D's rendering capabilities.
+
+Priorities:
+1. Realistic materials.
+2. Proper indoor lighting.
+3. Natural outdoor lighting.
+4. Shadow quality.
+5. Environmental atmosphere.
+6. Texture quality.
+7. Post-processing effects.
+
+Avoid excessive visual effects.
+
+## 8.3 Lighting
+
+Lighting is extremely important.
+
+Implement:
+- Indoor ceiling lights.
+- Table lamps.
+- Computer monitor glow.
+- Outdoor streetlights.
+- Car headlights.
+- Flashlight.
+- Night lighting.
+- Rainy outdoor lighting.
+
+The house should feel different during the day and night.
+
+## 8.4 Weather
+
+The first episode uses rain and wind.
+
+Implement:
+- Rain particles.
+- Rain sound.
+- Wind ambience.
+- Wet-looking outdoor surfaces.
+- Occasional thunder if suitable.
+
+Rain should not severely affect performance.
+
+## 8.5 Performance
+
+Target the following hardware:
+
+- AMD Ryzen 7 7730U.
+- 16 GB RAM.
+- Integrated Radeon graphics.
+- Windows 11.
+
+Performance priorities:
+- Efficient geometry.
+- Reusable models.
+- Texture optimisation.
+- Frustum culling.
+- Level-of-detail where useful.
+- Avoid unnecessary real-time lights.
+- Avoid loading every episode asset simultaneously.
+
+The game should be playable on integrated graphics.
+
+---
+
+# 9. SOUND DESIGN
+
+Sound is a major part of the horror experience.
+
+Required sound categories:
+
+## Environment
+- Rain.
+- Wind.
+- Distant traffic.
+- Room ambience.
+- Electrical humming.
+- Clock ticking.
+
+## Player
+- Walking footsteps.
+- Running footsteps.
+- Floor creaks.
+- Door interactions.
+- Object pickup sounds.
+
+## Technology
+- Phone vibration.
+- SMS notification.
+- Security alert.
+- Computer notification.
+- Alarm keypad.
+- Security siren.
+
+## Story
+- Distant footsteps.
+- Suspicious movement.
+- Closet movement.
+- Creaking floorboards.
+- Character dialogue.
+- Escape sequence audio.
+
+Use positional audio where possible.
+
+Sounds should appear to come from their actual locations.
+
+Do not play every sound at maximum volume.
+
+The audio should help players understand the environment.
+
+---
+
+# 10. ART AND 3D ASSET REQUIREMENTS
+
+Use the separate asset research document as the source for asset acquisition.
+
+Required categories:
+
+1. House exterior.
+2. Interior architecture.
+3. Kitchen.
+4. Pantry.
+5. Living room.
+6. Computer workspace.
+7. Bedrooms.
+8. Bathrooms.
+9. Attic and storage.
+10. Security equipment.
+11. Vehicles.
+12. Household objects.
+13. Characters.
+14. Character animations.
+15. Outdoor environment.
+
+## Asset rules
+
+- Prefer GLB/GLTF when practical.
+- FBX and OBJ may be converted when necessary.
+- Preserve texture files.
+- Keep original licence information.
+- Record attribution requirements.
+- Optimise large models.
+- Reuse assets.
+- Do not use copyrighted game assets without permission.
+- Do not use assets with incompatible licences.
+
+The project should include an asset catalogue.
+
+Every asset should have a record containing:
+- Name.
+- Source.
+- Original URL.
+- File format.
+- Licence.
+- Attribution requirements.
+- File location.
+- Conversion status.
+
+## Important
+
+Do not replace realistic 3D models with primitive cubes unless they are temporary development placeholders.
+
+The finished house should use actual environment and furniture assets.
+
+---
+
+# 11. TECHNICAL ARCHITECTURE
+
+## 11.1 Main technology
+
+| Component | Technology |
+|---|---|
+| Programming language | Python |
+| 3D engine | Panda3D |
+| Graphics | Panda3D rendering |
+| Physics | Panda3D Bullet where needed |
+| Audio | Panda3D audio |
+| Asset formats | GLB/GLTF, EGG, BAM, FBX, OBJ |
+| Development environment | Google Antigravity |
+| AI coding assistant | Gemini |
+
+## 11.2 Suggested project structure
+
+```text
+6TWELVE/
+│
+├── game.py
+├── requirements.txt
+├── README.md
+├── GDD.md
+├── ASSET_CATALOG.md
+│
+├── config/
+│   ├── settings.py
+│   └── episode_config.py
+│
+├── core/
+│   ├── game_manager.py
+│   ├── scene_manager.py
+│   ├── input_manager.py
+│   ├── save_manager.py
+│   └── audio_manager.py
+│
+├── player/
+│   ├── controller.py
+│   ├── camera.py
+│   ├── interaction.py
+│   ├── inventory.py
+│   └── flashlight.py
+│
+├── systems/
+│   ├── dialogue.py
+│   ├── smartphone.py
+│   ├── notifications.py
+│   ├── security_system.py
+│   ├── door_system.py
+│   ├── weather.py
+│   └── objective_manager.py
+│
+├── episodes/
+│   └── episode_01/
+│       ├── episode.py
+│       ├── story.py
+│       ├── events.py
+│       ├── dialogue.json
+│       ├── objectives.json
+│       └── scenes/
+│
+├── ui/
+│   ├── main_menu.py
+│   ├── pause_menu.py
+│   ├── settings_menu.py
+│   ├── phone_ui.py
+│   ├── interaction_ui.py
+│   └── inventory_ui.py
+│
+├── assets/
+│   ├── models/
+│   │   ├── environment/
+│   │   ├── house/
+│   │   ├── furniture/
+│   │   ├── kitchen/
+│   │   ├── bathroom/
+│   │   ├── props/
+│   │   ├── security/
+│   │   ├── vehicles/
+│   │   └── characters/
+│   │
+│   ├── textures/
+│   ├── materials/
+│   ├── animations/
+│   ├── sounds/
+│   ├── music/
+│   └── fonts/
+│
+└── tools/
+    ├── asset_converter.py
+    └── asset_validator.py
+```
+
+This is a suggested structure. Adjust it when necessary, but keep the architecture modular.
+
+## 11.3 Modular development
+
+Do not put the entire game inside one Python file.
+
+Separate major systems into independent modules.
+
+For example:
+- Player movement should not depend directly on story dialogue.
+- The phone system should not contain episode-specific story logic.
+- Episode events should be configurable.
+- The interaction system should work across all episodes.
+
+This will make future episodes easier to develop.
+
+---
+
+# 12. EPISODE AND STORY MANAGEMENT
+
+The game must support multiple episodes.
+
+Each episode should have its own:
+- Story configuration.
+- Characters.
+- Scenes.
+- Dialogue.
+- Objectives.
+- Events.
+- Assets.
+- Ending.
+
+The shared game systems should remain reusable.
+
+For example:
+
+```text
+episodes/
+    episode_01/
+    episode_02/
+    episode_03/
+```
+
+The episode manager should be capable of loading a selected episode.
+
+Do not hardcode all story events directly into the main game loop.
+
+Use a clear event and objective system.
+
+---
+
+# 13. USER INTERFACE
+
+## 13.1 Main menu
+
+The main menu should contain:
+
+- Continue.
+- New Game.
+- Episodes.
+- Settings.
+- Credits.
+- Exit.
+
+Use a dark, minimal visual design.
+
+Avoid unnecessary futuristic menus.
+
+## 13.2 In-game interface
+
+The gameplay interface should be minimal.
+
+Possible elements:
+- Interaction prompt.
+- Small crosshair.
+- Objective text.
+- Phone notification.
+- Inventory indicator.
+- Flashlight indicator if needed.
+
+Do not permanently display health bars, minimaps or unnecessary game statistics.
+
+The game is intended to feel immersive.
+
+## 13.3 Pause menu
+
+Include:
+- Resume.
+- Settings.
+- Restart checkpoint.
+- Main menu.
+- Exit.
+
+## 13.4 Settings
+
+Include:
+- Mouse sensitivity.
+- Master volume.
+- Music volume.
+- Sound effects volume.
+- Resolution.
+- Graphics quality.
+- Fullscreen/windowed mode.
+- Mouse inversion if supported.
+
+---
+
+# 14. SAVE SYSTEM
+
+Implement:
+- New game.
+- Continue.
+- Save checkpoints.
+- Load checkpoints.
+- Restart episode.
+
+Save information should include:
+- Selected episode.
+- Current act.
+- Current objective.
+- Story progress.
+- Important item states.
+- Completed interactions.
+- Relevant game settings.
+
+Use a reliable local save format such as JSON.
+
+Do not save temporary object references or engine objects directly.
+
+---
+
+# 15. GAMEPLAY DESIGN PRINCIPLES
+
+These principles must guide all development decisions.
+
+### Principle 1: Realism
+
+Objects should behave naturally.
+
+Doors should open realistically.
+
+Furniture should have believable proportions.
+
+Characters should move naturally.
+
+### Principle 2: Environmental storytelling
+
+The environment should communicate information without always requiring dialogue.
+
+Examples:
+- A wet umbrella.
+- An open pantry.
+- A missing key.
+- A sleeping bag in an attic.
+- An unfamiliar charger.
+
+### Principle 3: Slow tension
+
+Do not introduce horror immediately.
+
+Give the player enough time to become familiar with the house.
+
+### Principle 4: Meaningful exploration
+
+Every important location should have a purpose.
+
+Avoid filling the world with empty rooms that have no gameplay or storytelling value.
+
+### Principle 5: No unnecessary action
+
+The game should focus on exploration, investigation and survival.
+
+It is not a combat game.
+
+### Principle 6: Originality
+
+Use Fears to Fathom as a reference for atmosphere and storytelling only.
+
+All original story content, models, dialogue, characters and locations should be independently created or properly licensed.
+
+---
+
+# 16. DEVELOPMENT ROADMAP
+
+Development should happen in controlled stages.
+
+Do not attempt to build the entire game in one step.
+
+## Phase 1 — Foundation
+
+- Set up Python environment.
+- Install Panda3D.
+- Create project structure.
+- Create a working game window.
+- Implement first-person camera.
+- Implement player movement.
+- Implement basic collision.
+
+**Completion condition:** Player can walk around a basic test environment.
+
+## Phase 2 — House construction
+
+- Acquire the main house assets.
+- Build the ground floor.
+- Build the second floor.
+- Build the third floor.
+- Add stairs.
+- Add doors.
+- Add windows.
+- Add furniture.
+- Add collisions.
+
+**Completion condition:** Player can explore the entire house without falling through floors or walking through walls.
+
+## Phase 3 — Visual development
+
+- Apply realistic materials.
+- Add interior lights.
+- Add outdoor lighting.
+- Add shadows.
+- Add rain.
+- Add environmental ambience.
+- Optimise performance.
+
+**Completion condition:** The house looks like a believable residential environment.
+
+## Phase 4 — Gameplay systems
+
+- Interaction system.
+- Door system.
+- Inventory.
+- Smartphone.
+- Notifications.
+- Security panel.
+- Motion sensors.
+- Flashlight.
+- Objective manager.
+
+**Completion condition:** The player can interact with all important objects.
+
+## Phase 5 — Story implementation
+
+Implement all five acts.
+
+Add:
+- Scripted events.
+- Text messages.
+- Environmental clues.
+- Character appearances.
+- Story objectives.
+- Intruder reveal.
+- Escape sequence.
+- Ending.
+
+**Completion condition:** Episode 1 can be completed from beginning to end.
+
+## Phase 6 — Audio and polish
+
+- Add sound effects.
+- Add positional audio.
+- Improve animations.
+- Improve lighting.
+- Improve interactions.
+- Fix bugs.
+- Test performance.
+- Improve atmosphere.
+
+**Completion condition:** The episode feels like a complete horror game rather than a technical demo.
+
+## Phase 7 — Final testing
+
+Test:
+- All doors.
+- All stairs.
+- All interactions.
+- All objectives.
+- All notifications.
+- All story events.
+- All save checkpoints.
+- All character animations.
+- All endings.
+- Performance on target hardware.
+
+Do not declare the game complete if the main story cannot be finished reliably.
+
+---
+
+# 17. IMPORTANT AI DEVELOPMENT INSTRUCTIONS
+
+These instructions apply to every AI agent working on this project.
+
+## 17.1 Work directly in the project
+
+- Inspect the existing project before making changes.
+- Work in the currently opened Antigravity project folder.
+- Create and modify actual files.
+- Use the terminal when needed.
+- Run the game.
+- Test the implementation.
+- Fix errors rather than merely describing them.
+
+Do not respond with only instructions or code snippets when you can implement the requested feature directly.
+
+## 17.2 Do not make assumptions
+
+If an important detail is missing, ask before making a major irreversible decision.
+
+For minor implementation details, choose a sensible solution and document it.
+
+## 17.3 Do not use fake implementations
+
+Avoid:
+- Fake 3D environments made entirely of coloured cubes.
+- Empty rooms presented as completed locations.
+- Nonfunctional buttons.
+- Fake interactions.
+- Placeholder dialogue presented as final dialogue.
+- Objects that look interactive but cannot be used.
+- Teleporting doors.
+- Characters that do not animate.
+
+Temporary placeholders are acceptable during development, but they must be clearly identified and eventually replaced.
+
+## 17.4 Asset handling
+
+- Research assets before integrating them.
+- Preserve original licences.
+- Do not download paid assets without approval.
+- Do not overwrite original models.
+- Maintain a central asset catalogue.
+- Verify model paths.
+- Check textures.
+- Check model scale.
+- Check orientation.
+- Check compatibility.
+
+## 17.5 Code quality
+
+- Use modular Python code.
+- Avoid unnecessary dependencies.
+- Handle errors.
+- Use clear naming.
+- Keep reusable systems independent.
+- Document complicated systems.
+- Do not duplicate code unnecessarily.
+
+## 17.6 Testing
+
+After each major implementation:
+1. Run the game.
+2. Check the relevant feature.
+3. Inspect terminal output.
+4. Fix errors.
+5. Verify that existing features still work.
+
+Do not claim that something works without testing it.
+
+## 17.7 Performance
+
+Always consider the target laptop.
+
+Avoid:
+- Unnecessary high-polygon models.
+- Excessive real-time lights.
+- Huge uncompressed textures.
+- Loading every episode simultaneously.
+- Unnecessary background processing.
+
+Optimise without sacrificing the visual direction.
+
+---
+
+# 18. DEFINITION OF A SUCCESSFUL EPISODE
+
+Episode 1 is considered complete when:
+
+- The game launches reliably.
+- The player can move through the environment.
+- The complete house is explorable.
+- The main objects are realistic.
+- The player can interact with important objects.
+- The smartphone works.
+- Security notifications work.
+- Motion sensors behave correctly.
+- Story events trigger at the correct moments.
+- All five acts are playable.
+- The intruder reveal works.
+- The escape sequence works.
+- The ending plays correctly.
+- Audio and lighting support the horror atmosphere.
+- Save and load work.
+- The game runs acceptably on the target laptop.
+
+---
+
+# 19. FINAL CREATIVE DIRECTION
+
+6TWELVE is not supposed to be a typical horror game.
+
+It should make players question ordinary situations.
+
+A simple notification should create curiosity.
+
+An open door should create suspicion.
+
+A familiar hallway should suddenly feel unfamiliar.
+
+A normal house should gradually become frightening.
+
+The player should not know exactly what is happening until the evidence becomes impossible to ignore.
+
+**The central creative philosophy:**
+
+"Fear doesn't always come from what you see. Sometimes it comes from realising that something has been there all along."
+
+---
+
+# 20. FINAL INSTRUCTION TO ALL AI AGENTS
+
+Treat this document as the main source of truth for the project.
+
+Before implementing a feature:
+1. Understand the overall game.
+2. Read the relevant episode details.
+3. Check the existing architecture.
+4. Identify dependencies.
+5. Implement the feature in the correct module.
+6. Test it.
+7. Update documentation when necessary.
+
+Do not change the main story, character identities, episode structure or visual direction without approval.
+
+You may improve technical implementation and suggest creative improvements, but preserve the established concept.
+
+**Project name: 6TWELVE**
+
+**First episode: The Hallway Sensor**
+
+**Genre: First-Person Psychological Horror / Thriller / Mystery**
+
+**Technology: Python + Panda3D**
+
+**Visual direction: Realistic, atmospheric 3D horror inspired by Fears to Fathom.**
+
+**Long-term goal: Build a collection of interconnected, high-quality episodic horror experiences.**

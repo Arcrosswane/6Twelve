@@ -1,0 +1,44 @@
+6TWELVE Phase 4 — GLB Inspection Report
+==============================================================================
+File:        C:\Users\virat\OneDrive\Desktop\Projects\Game\assets\source\home.glb
+File Size:   0.64 MB (671,060 bytes)
+GLB Version: 2
+Generator:   Khronos glTF Blender I/O v5.3.43
+Nodes:       1
+Meshes:      1 (1 primitives)
+Vertices:    24,070
+Triangles:   15,410
+Materials:   0
+Textures:    0 (Images: 0)
+Animations:  0
+
+## Raw GLTF Local Accessor Bounding Box (Y-up — NOT world-transformed!)
+- Min (X, Y, Z): (-85.000, 0.000, -78.000)
+- Max (X, Y, Z): (85.000, 75.370, 78.000)
+- Span (X x Y x Z): 170.000 x 75.370 x 156.000
+
+## Performance Assessment (Ryzen 7 7730U / Radeon iGPU)
+- OK: Triangle count (15,410) is well within iGPU budget.
+
+## Semantic Keyword Hits (names of nodes / meshes / materials)
+- None matched standard architectural/furniture keywords (likely merged or generic names).
+
+## Primitives Without Material
+- MISSING_MATERIAL: mesh='model' (#0), prim=0, verts=24,070
+- Note: Usually caused by an untextured/default helper mesh or export omission; renders with empty RenderState in Panda3D.
+
+## Materials (up to 60)
+
+## Images
+
+## Node Hierarchy (up to 200 lines)
+- model [mesh='model' | t=(136.08,0.00,-124.87) | s=(2.60,2.60,2.60)]
+
+## Panda3D Runtime Load Check
+- RESULT: OK (loaded cleanly into Panda3D)
+- Panda3D TightBounds Min: (-85.000, -78.000, 0.000)
+- Panda3D TightBounds Max: (357.153, 327.741, 196.030)
+- Panda3D Size (W x D x H, Z-up): 442.153 x 405.741 x 196.030 m
+- Top-level children: 1
+- Textures found: 0
+- Materials found: 1
